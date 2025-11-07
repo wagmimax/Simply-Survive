@@ -1,0 +1,22 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "type": "shell",
+            "command": "mingw32-make",
+            "args": [
+                "-f",
+                "${workspaceFolder}/build/Makefile"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/build" // Ensure this path is correct
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}
